@@ -1,8 +1,7 @@
-# Welcome to the org.ASUX wiki!
+# Welcome to the org.ASUX GitHub-PROJECT wiki!
 
-# Windows 10 users!
-Are you a Windows user, who is barely familiar with Java, Maven and Git?
+Please see the organization home page for <b>Quick-start, Examples, Windows-users</b>, etc.. ..
 
-[Click here](https://github.com/org-asux/org.ASUX/wiki/Windows-users) for simple to use instructions - to setup your windows laptop, to run this project.
+[org.ASUX Organization Home page](https://github.com/org-asux/org-ASUX.github.io/wiki)
 
 -end-
